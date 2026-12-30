@@ -8,7 +8,7 @@
 [![Security](https://img.shields.io/badge/Security-Argon2id%20%2B%20OWASP%20ASVS-green.svg?style=for-the-badge)](#security-architecture)
 [![Test Suite](https://img.shields.io/badge/Tests-28%2F28%20Passed%20(100%25)-brightgreen.svg?style=for-the-badge)](#verification--test-results)
 
-> **EarnXpress** is a modern, high-concurrency international crowdsourcing marketplace designed to connect global **Buyers** and distributed **Workers**. Engineered from first principles with Next.js 15 App Router, TypeScript, NestJS, and PostgreSQL, the platform eliminates traditional 1:1 hiring bottlenecks by offering high-capacity multi-worker campaigns, transparent escrow security, independent deliverable review queues, and progressive web app (PWA) accessibility.
+> **EarnXpress** is a modern, high-concurrency international crowdsourcing marketplace designed to connect global **Buyers** and distributed **Workers**. Engineered from first principles with Next.js 14 App Router, TypeScript, NestJS, and PostgreSQL, the platform eliminates traditional 1:1 hiring bottlenecks by offering high-capacity multi-worker campaigns, transparent escrow security, independent deliverable review queues, and progressive web app (PWA) accessibility.
 
 ---
 
@@ -20,7 +20,6 @@
 | 💼 **Active Task Marketplace** | [https://earnxpress-marketplace.vercel.app/tasks](https://earnxpress-marketplace.vercel.app/tasks) | 🟢 11 Active Tasks |
 | 🎬 **Official Video Documentary** | [https://earnxpress-marketplace.vercel.app/documentary](https://earnxpress-marketplace.vercel.app/documentary) | 🟢 HD 1080p Stream |
 | 🎁 **Referral Bounty System** | [https://earnxpress-marketplace.vercel.app/referrals](https://earnxpress-marketplace.vercel.app/referrals) | 🟢 Multi-Tier Active |
-| 🛡️ **Founder Administrative Vault** | `https://earnxpress-marketplace.vercel.app/shihab-vault-7860` | 🔒 Private Access |
 | 🚫 **Public `/admin` Route** | `https://earnxpress-marketplace.vercel.app/admin` | 🛡️ Cloaked (404) |
 
 ---
@@ -56,7 +55,7 @@
 graph TD
     Client["Client Devices<br/>(Desktop, Tablet, Mobile PWA)"]
     
-    subgraph Frontend ["Frontend Layer (Next.js 15 App Router)"]
+    subgraph Frontend ["Frontend Layer (Next.js 14 App Router)"]
         Pages["Server & Client Components<br/>(Tailwind CSS + Lucide React)"]
         Middleware["Next.js Edge Middleware<br/>(Role RBAC & Vault Cloaking)"]
         PWA["PWA Manifest & Service Worker<br/>(Offline & Mobile Installable)"]
@@ -92,7 +91,7 @@ graph TD
 
 ```text
 earnxpress/
-├── frontend/                     # Next.js 15 Full-Stack Web Application
+├── frontend/                     # Next.js 14 Full-Stack Web Application
 │   ├── public/                   # Static assets, HD videos, thumbnails, PWA icons
 │   ├── src/
 │   │   ├── app/                  # App Router pages & API routes
@@ -192,7 +191,7 @@ npm run start:dev
 *Full-Stack Web Developer & Security Researcher*
 
 - 🌐 **GitHub**: [@md-shihab-ahmed](https://github.com/md-shihab-ahmed)
-- 💼 **LinkedIn**: [Md. Shihab Ahmed](https://www.linkedin.com/in/md-shihab-ahmed-32b703438/)
+- 💼 **LinkedIn**: [Md. Shihab Ahmed](https://www.linkedin.com/in/md-shihab-ahmed-cyse/)
 - 🚀 **Fiverr**: [shihab_55](https://www.fiverr.com/shihab_55)
 - 📧 **Contact**: `mdshihabahmed14796178@gmail.com`
 
