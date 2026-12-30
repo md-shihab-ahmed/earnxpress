@@ -21,8 +21,7 @@ export class SandboxMockAdapter implements IPaymentProviderAdapter {
 
   constructor(private readonly configService: ConfigService) {
     this.secretKey =
-      this.configService.get<string>('SANDBOX_MOCK_WEBHOOK_SECRET') ||
-      'earnxpress_sandbox_webhook_secret_key_999!';
+      this.configService.get<string>('SANDBOX_MOCK_WEBHOOK_SECRET');
   }
 
   async createOrder(params: CreateOrderParams): Promise<CreateOrderResult> {
