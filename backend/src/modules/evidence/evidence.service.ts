@@ -66,8 +66,7 @@ export class EvidenceService {
     }
     this.malwareScanner = new DefaultMalwareScanner();
     this.signingSecret =
-      this.configService.get<string>('JWT_ACCESS_SECRET') ||
-      'dev_evidence_signing_key_fallback_earnxpress_32_chars';
+      this.configService.getOrThrow<string>('JWT_ACCESS_SECRET');
   }
 
   /**
