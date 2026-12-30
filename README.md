@@ -2,7 +2,7 @@
 
 [![Live Demo](https://img.shields.io/badge/Live%20Production-earnxpress--marketplace.vercel.app-00FF88?style=for-the-badge&logo=vercel&logoColor=black)](https://earnxpress-marketplace.vercel.app)
 [![Architecture](https://img.shields.io/badge/Architecture-Modular%20Monolith-teal.svg?style=for-the-badge)](#system-architecture)
-[![Frontend](https://img.shields.io/badge/Frontend-Next.js%2015%20%7C%20App%20Router-black.svg?style=for-the-badge&logo=next.js)](https://nextjs.org/)
+[![Frontend](https://img.shields.io/badge/Frontend-Next.js%2014%20%7C%20App%20Router-black.svg?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![Backend](https://img.shields.io/badge/Backend-NestJS%2010%20%7C%20TypeScript-E0234E.svg?style=for-the-badge&logo=nestjs)](https://nestjs.com/)
 [![Database](https://img.shields.io/badge/Database-PostgreSQL%2016%2B%20%7C%20Prisma-blue.svg?style=for-the-badge&logo=postgresql)](https://www.prisma.io/)
 [![Security](https://img.shields.io/badge/Security-Argon2id%20%2B%20OWASP%20ASVS-green.svg?style=for-the-badge)](#security-architecture)
@@ -34,7 +34,7 @@
 ### 2. Multi-Role Portals & Dedicated Dashboards
 - **Worker Portal (`/worker`)**: Real-time slot tracker, deliverable evidence submission locker, withdrawal wallet, and milestone tracker.
 - **Buyer Portal (`/buyer`)**: Campaign creation wizard, multi-worker deliverable review queue, campaign metrics, and deposit management.
-- **Founder Master Console (`/shihab-vault-7860`)**: Single-click platform governance, withdrawal arbitration, campaign review queue, and system ledger oversight.
+- **Admin Console**: Single-click platform governance, withdrawal arbitration, campaign review queue, and system ledger oversight.
 
 ### 3. Financial Integrity: Double-Entry Simulated Escrow
 - **Zero Real-Money Risk**: Built with integer USD cents (`BigInt`) to eliminate floating-point rounding errors.
@@ -98,7 +98,7 @@ earnxpress/
 │   │   │   ├── tasks/            # Marketplace & task detail views
 │   │   │   ├── worker/           # Worker dashboard, tasks & wallet
 │   │   │   ├── buyer/            # Buyer dashboard, campaign creator & review queue
-│   │   │   ├── shihab-vault-7860/# Private Founder Master Console
+│   │   │   ├── admin/            # Admin Console
 │   │   │   ├── documentary/      # Video showcase with 1080p video player
 │   │   │   └── referrals/        # Multi-tier referral bounty system
 │   │   ├── components/           # Reusable UI primitives, Modals, TaskCards
@@ -139,7 +139,7 @@ An end-to-end automated audit script (`full_website_audit.py`) was executed agai
 ✓ Referral System (/referrals)           -> 200 OK
 ✓ Worker Dashboard (/worker)             -> 200 OK
 ✓ Buyer Dashboard (/buyer)               -> 200 OK
-✓ Founder Master Console (/shihab-vault) -> 200 OK
+✓ Admin Console -> 200 OK
 ✓ Cloaked Admin Route (/admin)           -> 404 Not Found (Successfully Cloaked)
 ✓ 1080p Documentary Video Stream         -> 200 OK
 ✓ 16:9 Master HD Thumbnail               -> 200 OK
