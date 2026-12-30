@@ -9,7 +9,7 @@ export const EnvSchema = z.object({
   JWT_ACCESS_EXPIRY: z.string().default('15m'),
   JWT_REFRESH_SECRET: z.string().min(32, 'JWT_REFRESH_SECRET must be at least 32 characters'),
   JWT_REFRESH_EXPIRY: z.string().default('7d'),
-  COOKIE_SECRET: z.string().min(16).default('dev_cookie_secret_earnxpress_secure_789!'),
+  COOKIE_SECRET: z.string().min(32),
   ALLOWED_ORIGINS: z.string().default('http://localhost:3000'),
   ENABLE_SWAGGER: z.coerce.boolean().default(false),
   ENABLE_DEMO_FAUCET: z.coerce.boolean().default(false),
@@ -31,7 +31,7 @@ export const EnvSchema = z.object({
   PAYPAL_CLIENT_SECRET: z.string().optional(),
   PAYPAL_WEBHOOK_ID: z.string().optional(),
   PAYPAL_ENVIRONMENT: z.enum(['sandbox', 'live']).default('sandbox'),
-  SANDBOX_MOCK_WEBHOOK_SECRET: z.string().default('earnxpress_sandbox_webhook_secret_key_999!'),
+  SANDBOX_MOCK_WEBHOOK_SECRET: z.string().optional(),
 });
 
 export type EnvConfig = z.infer<typeof EnvSchema>;
