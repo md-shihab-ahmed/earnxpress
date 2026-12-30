@@ -15,7 +15,7 @@ async function bootstrap() {
 
   // 1. Security Headers & Cookie Parsing
   app.use(helmet());
-  app.use(cookieParser(process.env.COOKIE_SECRET || 'dev_cookie_secret_earnxpress_secure_789!'));
+  app.use(cookieParser(process.env.COOKIE_SECRET));
 
   // 2. Cross-Origin Resource Sharing (CORS)
   const allowedOrigins = process.env.ALLOWED_ORIGINS
